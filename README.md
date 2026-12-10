@@ -7,7 +7,7 @@ Building reliable apps, tools, and sometimes fun experiments in blockchain & des
 - 🔭 Currently working on clean C# desktop applications and refactoring game-like projects
 - 🌱 Learning advanced .NET patterns, testing, and CI/CD
 - 👨‍💻 Check out my pinned repos below for full-stack, Solana tooling, and structured C# code
-- 📫 Reach me: [your-email] or connect on [LinkedIn if you have one]
+- 📫 Reach me through my website: [3verettholt.com](https://3verettholt.com)
 
 ### 🛠️ Tech Stack
 **Languages:** C# • JavaScript • TypeScript • HTML/CSS  
